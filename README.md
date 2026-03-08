@@ -1,4 +1,4 @@
-<h1>Weather App</h1>h1>
+<h1>Weather App</h1>
 A simple weather application that displays current weather information for any city.
 <img width="553" height="650" alt="image" src="https://github.com/user-attachments/assets/cd6a22ec-0856-4852-a963-af6ea921817c" />
 
@@ -18,7 +18,7 @@ View the current weather information for that city
 
 Technologies Used
 <ul>
-HTML
+<li>HTML</li>
 
 <li>CSS</li>
 
