@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather app</title>
+    <script src="main.js"></script>
+    <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
+
+</head>
+<body>
+    <div class="card">
+        <div class="search">
+            <input type="text" name="#" id="search" placeholder="Enter city name">
+            <i class='bx bx-search' id="btn" onclick="getweather()"></i>
+        </div>
+        <div class="weather-icon">
+            <img src="images/clear.png" alt="" id="weather-icon">
+            <span id="temp">22°C</span>
+            <span id="city">New York</span>
+       </div><br><br>
+       <div class="footer">
+            <div class="location">
+                <img src="images/humidity.png" alt="">
+                <div class="detaills">
+                    <span id="hum">64%</span> 
+                    <p>Humidity</p>
+                </div>
+               
+            </div>
+            <div class="location">
+                <img src="images/wind.png" alt="">
+                <div class="detaills">
+                    <span id="wind">24KM/h</span> 
+                    <p>Wind</p>
+                </div>
+               
+            </div>
+           
+       </div>
+    
+    
+</body>
+</html>
